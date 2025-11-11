@@ -4,6 +4,7 @@ import lombok.Data;
 
 
 @Entity
+@Table(name="users")
 @Data
 public class User{
 
@@ -16,7 +17,7 @@ public class User{
 
 
     @Column(unique = true ,nullable = false )
-    private String Email;
+    private String email;
 
     @Column(nullable = false )
     private String Password;
@@ -29,7 +30,7 @@ public class User{
     public User(String firstName, String lastName, String Email, String Password) {
         this.firstName = firstName;
         this.lastName = lastName;
-        this.Email = Email;
+        this.email = Email;
         this.Password = Password;
         this.Role=UserRole.USER;
     }
