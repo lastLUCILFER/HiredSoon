@@ -20,18 +20,16 @@ public class User{
     private String email;
 
     @Column(nullable = false )
-    private String Password;
+    private String password;
 
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false )
-    private UserRole  Role;
+    private UserRole  Role=UserRole.USER;
 
     public User(){};
     public User(String firstName, String lastName, String Email, String Password) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = Email;
-        this.Password = Password;
-        this.Role=UserRole.USER;
+        this.password = Password;
     }
 }

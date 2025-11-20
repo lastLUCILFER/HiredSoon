@@ -9,7 +9,6 @@ public class userResponse {
     private int Id;
     private String firstName;
     private String lastName;
-    private String Email;
-    private String Password;
-    private UserRole Role;
+    private String email;
+    private String password;
 }
